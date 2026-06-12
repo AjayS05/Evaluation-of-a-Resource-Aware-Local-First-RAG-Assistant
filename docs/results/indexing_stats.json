@@ -1,0 +1,10 @@
+{
+  "corpus_path": "/home/pi5/edge-rag-maintenance/data/processed/delucionqa/corpus.jsonl",
+  "shard_directory": "/home/pi5/edge-rag-maintenance/data/qdrant-edge/delucionqa-hybrid",
+  "document_count": 930,
+  "embedding_model": "BAAI/bge-small-en-v1.5",
+  "vector_dimension": 384,
+  "batch_size": 32,
+  "indexing_time_seconds": 1179.931,
+  "process_memory_mb_after_indexing": 1327.125
+}

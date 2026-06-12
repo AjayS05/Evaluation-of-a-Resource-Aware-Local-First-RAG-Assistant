@@ -1,0 +1,21 @@
+{
+  "completed_pairs": 12,
+  "total_questions": 12,
+  "mean_local_seconds": 20.308,
+  "mean_gemini_seconds": 5.076,
+  "median_local_seconds": 20.462,
+  "median_gemini_seconds": 0.711,
+  "latency_ratio": 4.0,
+  "in_scope_question_count": 8,
+  "out_of_scope_question_count": 2,
+  "local_in_scope_answer_rate": 50.0,
+  "gemini_in_scope_answer_rate": 87.5,
+  "local_out_of_scope_refusal_accuracy": 100.0,
+  "gemini_out_of_scope_refusal_accuracy": 50.0,
+  "notes": [
+    "The calculated comparison is a secondary generation-layer evaluation.",
+    "Both models received the same retrieved passages and grounding prompt.",
+    "Automatically calculated behavior metrics measure latency, answer availability, and out-of-scope refusal behavior.",
+    "They do not replace a full human review of factual correctness."
+  ]
+}

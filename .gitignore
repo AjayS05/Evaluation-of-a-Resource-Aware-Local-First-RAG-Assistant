@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# Environment variables and secrets
+.env
+.env.*
+*.key
+*.pem
+secrets/
+credentials/
+
+# Gemini and API credentials
+*api_key*
+*apikey*
+*credentials*.json
+
+# Local LLM models and llama.cpp builds
+*.gguf
+*.bin
+models/
+llama.cpp/
+build/
+
+# Local Qdrant Edge database shard
+data/qdrant-edge/
+
+# Downloaded and processed datasets
+data/raw/
+data/processed/
+data/models/
+
+# Runtime queue, logs and temporary files
+data/results/pending_escalations.jsonl
+data/results/dismissed_escalations.jsonl
+data/results/remote_fallback_responses.jsonl
+data/results/local_first_assistant_queries.csv
+data/results/local_llm_responses.jsonl
+data/results/*_debug.json
+data/results/**/*.csv
+data/results/**/*.jsonl
+*.log
+*.tmp
+
+# Backups
+*.bak*
+final_snapshot/
+profile_runs_before_prompt_tightening/
+invalid_all_refusal_run/
+exploratory_local_generation_profiles/
+
+# Streamlit
+.streamlit/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

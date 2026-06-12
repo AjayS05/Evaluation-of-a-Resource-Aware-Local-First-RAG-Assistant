@@ -1,0 +1,28 @@
+{
+  "generated_at": "2026-06-05T17:44:51.203265+00:00",
+  "workflow": "Local-first retrieval with remote API fallback and local queue retry",
+  "evaluation_scope": "Application-level controlled remote-unavailability simulation",
+  "network_configuration_modified": false,
+  "cloud_project_modified": false,
+  "query_log_records": 12,
+  "outcome_counts": {
+    "resolved_locally": 4,
+    "queued_for_later_escalation": 3,
+    "resolved_by_remote_fallback": 5
+  },
+  "current_pending_queue_size": 0,
+  "remote_fallback_response_count": 9,
+  "mean_local_retrieval_latency_ms": 33.537,
+  "mean_remote_fallback_latency_ms": 5517.898,
+  "observed_capabilities": {
+    "local_retrieval_without_remote_api": true,
+    "queue_when_remote_unavailable": true,
+    "remote_fallback_success_observed": true,
+    "queued_retry_after_remote_recovery": true
+  },
+  "notes": [
+    "This summary supports the availability evaluation of the local-first workflow.",
+    "It is not the main retrieval-quality benchmark.",
+    "Remote unavailability was simulated at application level without changing Wi-Fi, routing, firewall rules, Docker, or system services."
+  ]
+}

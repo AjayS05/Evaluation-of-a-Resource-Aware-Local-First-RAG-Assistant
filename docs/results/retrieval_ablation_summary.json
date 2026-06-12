@@ -1,0 +1,62 @@
+{
+  "dataset": "RAGBench DelucionQA",
+  "evaluation_type": "Retrieval ablation comparison using an unchanged local Qdrant Edge shard",
+  "evaluation_scope": "Queries from the test split with at least one RAGBench-annotated relevant context passage",
+  "embedding_model": "BAAI/bge-small-en-v1.5",
+  "edge_database": "Qdrant Edge",
+  "test_queries_total": 184,
+  "queries_evaluated_per_method": 183,
+  "queries_without_annotated_relevance_skipped": 1,
+  "final_limit": 5,
+  "hybrid_prefetch_limit_per_retriever": 20,
+  "hybrid_fusion": "Reciprocal Rank Fusion with k=60",
+  "local_processing_rate": 1.0,
+  "external_api_calls": 0,
+  "results": [
+    {
+      "retrieval_method": "dense_only",
+      "queries_evaluated": 183,
+      "annotated_hit_at_1": 0.68306,
+      "annotated_hit_at_3": 0.918033,
+      "annotated_hit_at_5": 0.95082,
+      "mean_reciprocal_rank": 0.794353,
+      "mean_retrieval_latency_ms": 18.463,
+      "median_retrieval_latency_ms": 17.505,
+      "p95_retrieval_latency_ms": 26.015,
+      "maximum_retrieval_latency_ms": 34.731,
+      "process_memory_mb_after_method": 310.625,
+      "local_processing_rate": 1.0,
+      "external_api_calls": 0
+    },
+    {
+      "retrieval_method": "bm25_only",
+      "queries_evaluated": 183,
+      "annotated_hit_at_1": 0.551913,
+      "annotated_hit_at_3": 0.748634,
+      "annotated_hit_at_5": 0.846995,
+      "mean_reciprocal_rank": 0.662842,
+      "mean_retrieval_latency_ms": 0.098,
+      "median_retrieval_latency_ms": 0.082,
+      "p95_retrieval_latency_ms": 0.122,
+      "maximum_retrieval_latency_ms": 2.194,
+      "process_memory_mb_after_method": 311.938,
+      "local_processing_rate": 1.0,
+      "external_api_calls": 0
+    },
+    {
+      "retrieval_method": "hybrid_rrf",
+      "queries_evaluated": 183,
+      "annotated_hit_at_1": 0.721311,
+      "annotated_hit_at_3": 0.896175,
+      "annotated_hit_at_5": 0.945355,
+      "mean_reciprocal_rank": 0.809836,
+      "mean_retrieval_latency_ms": 19.904,
+      "median_retrieval_latency_ms": 18.698,
+      "p95_retrieval_latency_ms": 28.788,
+      "maximum_retrieval_latency_ms": 32.928,
+      "process_memory_mb_after_method": 312.062,
+      "local_processing_rate": 1.0,
+      "external_api_calls": 0
+    }
+  ]
+}

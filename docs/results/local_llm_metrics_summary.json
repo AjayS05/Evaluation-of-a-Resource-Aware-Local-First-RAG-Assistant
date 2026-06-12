@@ -1,0 +1,18 @@
+{
+  "generated_at": "2026-06-06T00:32:56.499009+00:00",
+  "local_llm": "Qwen3-0.6B-Q8_0",
+  "runtime": "llama.cpp loopback-only server",
+  "evaluation_scope": "Supporting local-generation latency measurement from interactive assistant tests",
+  "local_llm_response_count": 9,
+  "refusal_response_count": 7,
+  "mean_generation_latency_ms": 7711.942,
+  "median_generation_latency_ms": 4895.237,
+  "p95_generation_latency_ms": 18291.681,
+  "minimum_generation_latency_ms": 1420.279,
+  "maximum_generation_latency_ms": 18291.681,
+  "notes": [
+    "Local generation latency is reported separately from retrieval latency.",
+    "This is a supporting interactive measurement, not a benchmark of language-model answer quality.",
+    "The local Qwen model is used for grounded answer generation from retrieved vehicle-manual passages."
+  ]
+}
